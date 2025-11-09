@@ -1,4 +1,4 @@
-Python Small Programs 🐍
+Guess The Number(Mini Project) 🐍
 A collection of basic and beginner-friendly Python programs to help new coders learn fundamentals.
 
 🔹 Features:
